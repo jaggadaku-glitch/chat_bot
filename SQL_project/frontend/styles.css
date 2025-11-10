@@ -1,0 +1,5 @@
+body {font-family: 'Inter', sans-serif; background: #fafafa; color: #222;}
+.shell {width: 400px; margin: 120px auto; background: white; padding: 25px; border-radius: 12px; box-shadow: 0 0 10px rgba(0,0,0,0.1);}
+input {width: 70%; padding: 8px; border: 1px solid #ccc; border-radius: 6px;}
+button {padding: 8px 15px; border: none; background: #222; color: #fff; border-radius: 6px; cursor: pointer;}
+#ans {margin-top: 15px; font-weight: 500;}
